@@ -1,0 +1,28 @@
+{
+  "reviewId": "1546d820-e5f9-4020-87ca-d0e357ff379a",
+  "reviewRequestTimestamp": "2026-11-27T19:16:35.946Z",
+  "requestedDurationSeconds": 300,
+  "exportCompletionStatus": "partial",
+  "cameras": [
+    {
+      "cameraId": "cam-01",
+      "displayName": "Camera 1",
+      "actualDurationSeconds": 0,
+      "status": "failed",
+      "error": "No completed recording segments were available for this camera."
+    },
+    {
+      "cameraId": "cam-02",
+      "displayName": "Camera 2",
+      "actualDurationSeconds": 65.04461108398438,
+      "actualStart": "2026-11-27T19:15:30.880Z",
+      "actualEnd": "2026-11-27T19:16:35.924Z",
+      "fileName": "cam-02.mp4",
+      "codec": "H264",
+      "resolution": "1280×720",
+      "frameRate": 30,
+      "status": "partial"
+    }
+  ],
+  "diskFreeBytes": 31987662848
+}

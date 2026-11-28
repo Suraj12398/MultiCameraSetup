@@ -1,0 +1,20 @@
+export declare const projectRoot: string;
+export declare const config: {
+    projectRoot: string;
+    host: string;
+    port: number;
+    publicBaseUrl: string;
+    webRtcBaseUrl: string;
+    mediaApiUrl: string;
+    playbackUrl: string;
+    storageDir: string;
+    bufferDir: string;
+    recordingsDir: string;
+    certPath: string;
+    keyPath: string;
+    retentionMs: number;
+    retentionSweepMs: number;
+    exportCoverageWaitMs: number;
+    ffmpegPath: string;
+    maxCameras: number;
+};

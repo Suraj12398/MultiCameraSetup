@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cam-01",
+    "name": "Camera 1",
+    "path": "cam-01",
+    "updatedAt": "2026-11-27T18:47:03.680Z",
+    "width": 1280,
+    "height": 720,
+    "frameRate": 30,
+    "codec": "H264"
+  },
+  {
+    "id": "cam-02",
+    "name": "Camera 2",
+    "path": "cam-02",
+    "updatedAt": "2026-11-27T19:15:30.385Z",
+    "width": 1280,
+    "height": 720,
+    "frameRate": 30,
+    "codec": "H264"
+  }
+]

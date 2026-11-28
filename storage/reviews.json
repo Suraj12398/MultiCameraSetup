@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1546d820-e5f9-4020-87ca-d0e357ff379a",
+    "requestedAt": "2026-11-27T19:16:35.946Z",
+    "requestedDurationSeconds": 300,
+    "status": "partial",
+    "results": [
+      {
+        "cameraId": "cam-01",
+        "cameraName": "Camera 1",
+        "actualDurationSeconds": 0,
+        "status": "failed",
+        "error": "No completed recording segments were available for this camera."
+      },
+      {
+        "cameraId": "cam-02",
+        "cameraName": "Camera 2",
+        "fileName": "cam-02.mp4",
+        "actualStart": "2026-11-27T19:15:30.880Z",
+        "actualEnd": "2026-11-27T19:16:35.924Z",
+        "actualDurationSeconds": 65.04461108398438,
+        "codec": "H264",
+        "resolution": "1280×720",
+        "frameRate": 30,
+        "status": "partial"
+      }
+    ]
+  },
+  {
+    "id": "ed9006dd-cac7-4d97-b398-95f8160b56ff",
+    "requestedAt": "2026-11-27T18:59:15.347Z",
+    "requestedDurationSeconds": 300,
+    "status": "partial",
+    "results": [
+      {
+        "cameraId": "cam-01",
+        "cameraName": "Camera 1",
+        "fileName": "cam-01.mp4",
+        "actualStart": "2026-11-27T18:54:29.361Z",
+        "actualEnd": "2026-11-27T18:59:15.347Z",
+        "actualDurationSeconds": 196.88,
+        "codec": "H264",
+        "resolution": "1280×720",
+        "frameRate": 30,
+        "status": "partial"
+      },
+      {
+        "cameraId": "cam-02",
+        "cameraName": "Camera 2",
+        "actualDurationSeconds": 0,
+        "status": "failed",
+        "error": "No completed recording segments were available for this camera."
+      }
+    ]
+  },
+  {
+    "id": "3e9fd136-7856-47bf-9a24-84f1f85f5b78",
+    "requestedAt": "2026-11-27T18:58:44.518Z",
+    "requestedDurationSeconds": 300,
+    "status": "partial",
+    "results": [
+      {
+        "cameraId": "cam-01",
+        "cameraName": "Camera 1",
+        "fileName": "cam-01.mp4",
+        "actualStart": "2026-11-27T18:54:29.361Z",
+        "actualEnd": "2026-11-27T18:58:44.518Z",
+        "actualDurationSeconds": 166.051,
+        "codec": "H264",
+        "resolution": "1280×720",
+        "frameRate": 30,
+        "status": "partial"
+      },
+      {
+        "cameraId": "cam-02",
+        "cameraName": "Camera 2",
+        "actualDurationSeconds": 0,
+        "status": "failed",
+        "error": "No completed recording segments were available for this camera."
+      }
+    ]
+  },
+  {
+    "id": "e3a33a70-9f46-4217-961b-f5f5158e3239",
+    "requestedAt": "2026-11-27T18:57:55.552Z",
+    "requestedDurationSeconds": 300,
+    "status": "partial",
+    "results": [
+      {
+        "cameraId": "cam-01",
+        "cameraName": "Camera 1",
+        "fileName": "cam-01.mp4",
+        "actualStart": "2026-11-27T18:54:29.361Z",
+        "actualEnd": "2026-11-27T18:57:55.552Z",
+        "actualDurationSeconds": 117.085,
+        "codec": "H264",
+        "resolution": "1280×720",
+        "frameRate": 30,
+        "status": "partial"
+      },
+      {
+        "cameraId": "cam-02",
+        "cameraName": "Camera 2",
+        "actualDurationSeconds": 0,
+        "status": "failed",
+        "error": "No completed recording segments were available for this camera."
+      }
+    ]
+  }
+]

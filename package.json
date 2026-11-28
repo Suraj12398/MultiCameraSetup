@@ -1,0 +1,19 @@
+{
+  "name": "local-multi-camera-review",
+  "private": true,
+  "type": "module",
+  "workspaces": ["apps/server", "apps/web", "packages/shared-types"],
+  "scripts": {
+    "dev": "concurrently -k -n server,web,media -c blue,green,yellow \"npm run dev --workspace @local-review/server\" \"npm run dev --workspace @local-review/web\" \"npm run dev:media\"",
+    "build": "npm run build --workspace @local-review/shared-types && npm run build --workspace @local-review/web && npm run build --workspace @local-review/server",
+    "start": "concurrently -k -n server,media -c blue,yellow \"npm run start --workspace @local-review/server\" \"npm run dev:media\"",
+    "dev:media": "./mediamtx mediamtx.yml",
+    "cert:serve": "python3 -m http.server 8765 --bind 0.0.0.0 --directory cert-transfer",
+    "test": "npm run test --workspace @local-review/server",
+    "typecheck": "npm run typecheck --workspace @local-review/shared-types && npm run typecheck --workspace @local-review/web && npm run typecheck --workspace @local-review/server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,53 @@
+# Local browser publishing, live viewing, segmented recording, and time-range
+# playback for Courtside Review. See README.md before exposing listeners.
+
+logLevel: info
+
+# Only enable the protocols used by this application.
+rtsp: no
+rtmp: no
+hls: no
+srt: no
+moq: no
+
+# Restrict the management API to this laptop.
+api: yes
+apiAddress: 127.0.0.1:9997
+
+# HTTPS is required because phone browsers need a secure page for getUserMedia.
+# create-local-cert.sh creates these files and README.md explains phone trust.
+webrtc: yes
+webrtcAddress: :8889
+webrtcEncryption: yes
+webrtcServerKey: certs/server.key
+webrtcServerCert: certs/server.crt
+# The camera page and dashboard use these origins while talking to the WHIP/WHEP port.
+webrtcAllowOrigins:
+  - https://192.168.1.41:8443
+  - https://192.168.1.41:5173
+  - https://localhost:8443
+  - https://localhost:5173
+webrtcLocalUDPAddress: :8189
+webrtcLocalTCPAddress: :8189
+# Set this to the laptop's stable Wi-Fi IPv4 address before starting MediaMTX.
+webrtcAdditionalHosts: [192.168.1.41]
+
+# Keep playback and management on loopback; Fastify proxies application access.
+playback: yes
+playbackAddress: 127.0.0.1:9996
+playbackEncryption: no
+playbackAllowOrigins: ['https://*']
+
+pathDefaults:
+  record: yes
+  recordPath: ./storage/buffer/%path/%Y-%m-%d_%H-%M-%S-%f_%z
+  recordFormat: fmp4
+  recordPartDuration: 1s
+  recordMaxPartSize: 50M
+  # Minimum duration; IDR/keyframe spacing can make actual segments longer.
+  recordSegmentDuration: 15s
+  # The application performs retention so active review exports can hold locks.
+  recordDeleteAfter: 0s
+
+paths:
+  all_others:
